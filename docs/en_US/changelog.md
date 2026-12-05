@@ -1,5 +1,12 @@
 # Changelog JeeAlexa
 
+## [1.0.1] - 2026-12-05
+### Added & Improved
+- **Custom Scenario template for `Speak (TTS)`**: displays `Message`, optional `Volume (0-100)` (with quick suggestions `10`–`100` and night volume cap support), and `Mode` (`Normal`, `Whisper`, `Announcement`) instead of the generic `Title` field.
+- **Inline Volume (0–100) on voice & audio commands**: supported on `whisper`, `announcement`, `text_command`, `ask`, `sound`, `music`, and `routine` (including WHA speaker groups), as well as in the TTS/SSML Studio, Command Tester, and Commands tab; automatically applied on plugin update.
+- **Security hardening**: `X-Daemon-Token` authentication on the local daemon API, environment-variable token passing, strict `0600`/`0700` storage permissions + `.htaccess` protection, removal of plaintext passwords from session files, hardened proxy redirects/headers/XSS escaping, HTTPS connection advisory, and pinned `uv` installer.
+- **UI & Translations**: fixed device card centering and footer overflow with notification badges, completed `fr_FR`/`en_US`/`es_ES` translations, and added `sp_SP` for Jeedom Market Spanish detection.
+
 ## [1.0.0] - 2026-11-28
 ### Added & Improved
 - First `1.0.0` release.
