@@ -6,6 +6,7 @@
 - **Volume (0–100) intégré aux commandes vocales et audio** : pris en charge sur `whisper`, `announcement`, `text_command`, `ask`, `sound`, `music` et `routine` (y compris sur les groupes `WHA`), ainsi que dans le Studio TTS/SSML, le Testeur de commandes et l'onglet Commandes ; appliqué automatiquement lors de la mise à jour du plugin.
 - **Renforcement de la cybersécurité** : authentification `X-Daemon-Token` sur l'API locale du démon, transmission du jeton par variable d'environnement, permissions strictes `0600`/`0700` + `.htaccess`, suppression des mots de passe en clair, durcissement des redirections/en-têtes/XSS du proxy, avertissement HTTP non chiffré et installation épinglée de `uv`.
 - **Interface et Traductions** : correction du centrage des cartes et du débordement du pied de carte avec badges, traductions complétées en `fr_FR`/`en_US`/`es_ES` et ajout de `sp_SP` pour la détection sur le Market Jeedom.
+- **Conformité Jeedom 4.4+ & Debian 13** : compatibilité Debian 13 (`os.max: 13.99`), prérequis Core `4.4+`, callback interne via `network::getNetworkAccess`, suivi standard `dependance`, types génériques multimédia, alertes/confirmations Core 4.4 (`jeedomUtils`/`jeeDialog`) et `htmlstate` en temps réel.
 
 ## [1.0.0] - 28/11/2026
 ### Ajouté et Amélioré

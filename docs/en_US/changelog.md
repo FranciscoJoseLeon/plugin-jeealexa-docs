@@ -6,6 +6,7 @@
 - **Inline Volume (0–100) on voice & audio commands**: supported on `whisper`, `announcement`, `text_command`, `ask`, `sound`, `music`, and `routine` (including WHA speaker groups), as well as in the TTS/SSML Studio, Command Tester, and Commands tab; automatically applied on plugin update.
 - **Security hardening**: `X-Daemon-Token` authentication on the local daemon API, environment-variable token passing, strict `0600`/`0700` storage permissions + `.htaccess` protection, removal of plaintext passwords from session files, hardened proxy redirects/headers/XSS escaping, HTTPS connection advisory, and pinned `uv` installer.
 - **UI & Translations**: fixed device card centering and footer overflow with notification badges, completed `fr_FR`/`en_US`/`es_ES` translations, and added `sp_SP` for Jeedom Market Spanish detection.
+- **Jeedom 4.4+ & Debian 13 compliance**: Debian 13 support (`os.max: 13.99`), Core `4.4+` requirement, internal callback via `network::getNetworkAccess`, standard dependency progress tracking, media generic types, Core 4.4 alerts/confirmations (`jeedomUtils`/`jeeDialog`), and real-time `htmlstate`.
 
 ## [1.0.0] - 2026-11-28
 ### Added & Improved
